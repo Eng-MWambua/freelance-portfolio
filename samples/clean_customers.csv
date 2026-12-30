@@ -1,0 +1,10 @@
+name,email,signup_date,amount,email_valid
+Alice M.,alice@acme.com,2024-05-07,980.00,yes
+Bob Otieno,bob@acme,2024-05-12,,no
+Bob Otieno,bob@acme.com,2024-05-12,,yes
+David K.,david@acme.com,2024-06-18,1450.00,yes
+Grace N.,grace@acme.com,2024-07-02,760.00,yes
+Jane W.,jane@acme.com,2024-04-03,1200.00,yes
+Moses K.,moses@acme.com,,,yes
+Peter O.,peter@acme.com,2024-08-21,2120.00,yes
+Sarah A.,sarah@acme.com,2024-09-09,540.00,yes

@@ -1,0 +1,15 @@
+name,email,signup_date,amount
+Jane W.,Jane@Acme.com ,03/04/24,"$1,200"
+  jane w. ,jane@acme.com,3/4/2024,1200
+Bob Otieno,bob@acme,12-05-2024,
+ALICE M.,alice@acme.com,"May 7, 2024","$980.00"
+Bob Otieno,Bob@Acme.com,12/5/24,N/A
+Jane W.,jane@acme.com,2024-03-04,$1200
+David K.,david@acme.com,2024/06/18,1450
+Grace N.,GRACE@acme.com,2 Jul 2024,$760.00
+Grace N.,grace@acme.com,2024-07-02,760
+Peter O.,peter@acme.com,21 Aug 2024,"2,120"
+Peter O.,peter@acme.com,2024-08-21,$2120
+Sarah A.,sarah@acme.com,09/09/2024,540
+,,
+Moses K.,moses@acme.com,not a date,—
